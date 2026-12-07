@@ -1,60 +1,47 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Únete al canal público MeshCore #latinosfl para operadores de toda Florida.">
-  <meta name="theme-color" content="#111c2e">
-  <title>#latinosfl — MeshCore Florida</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { background: #111c2e; color: #f5f8fe; font-family: system-ui, Arial, sans-serif; margin: 0; min-height: 100vh; padding: 24px 12px; text-align: center; display: grid; place-items: center; }
-    article { width: 100%; max-width: 620px; padding: 34px 24px; background: #1e2e40; border: 1px solid #33445c; border-radius: 22px; }
-    h1 { font-size: clamp(2.6rem, 11vw, 4rem); color: #ffab43; margin: .3em 0; }
-    .tag { color: #4de0c8; letter-spacing: .07em; font-size: .85rem; font-weight: 650; }
-    p { line-height: 1.6; }
-    .sub { color: #d0dfec; }
-    a.button { display: block; background: #ffab43; color: #141a25; padding: 16px 20px; border-radius: 12px; font-weight: 750; text-decoration: none; margin: 24px 0 10px; font-size: 1.1rem; }
-    a.button:focus-visible, button:focus-visible { outline: 3px solid #50e5ce; outline-offset: 3px; }
-    hr { border: 0; border-top: 1px solid #47586c; margin: 26px 0; }
-    .fallback { text-align: left; line-height: 1.7; }
-    code { color: #ffbf6e; overflow-wrap: anywhere; }
-    small { color: #c2d2df; }
-    button { padding: 12px 18px; border: 1px solid #6d859c; border-radius: 10px; background: #2c4560; color: #fff; font-weight: 650; cursor: pointer; }
-  </style>
-</head>
-<body>
-  <article>
-    <p class="tag">📡 MESHCORE · FLORIDA</p>
-    <h1>#latinosfl</h1>
-    <p>¡Bienvenidos a #latinosfl! Un canal público MeshCore para la comunidad latina y operadores LoRa de habla hispana en todo el estado de Florida. Comparte pruebas de señal, información sobre repetidores y conecta con otros operadores.</p>
-    <a class="button" href="meshcore://channel/add?name=%23latinosfl&amp;secret=10ac30de4f5a420c6dc131383715d03c">📲 Abrir en MeshCore / Join Channel</a>
-    <p class="sub"><small>Únete desde cualquier región de Florida usando MeshCore en tu teléfono. Algunos navegadores no permiten abrir enlaces de aplicaciones directamente.</small></p>
-    <hr>
-    <div class="fallback">
-      <strong>Si el botón no abre MeshCore:</strong>
-      <ol>
-        <li>Abre la app MeshCore.</li>
-        <li>Elige Add Channel e introduce los detalles del canal.</li>
-        <li>Nombre: <code>#latinosfl</code></li>
-        <li>Clave: <code>10ac30de4f5a420c6dc131383715d03c</code></li>
-      </ol>
-    </div>
-    <button type="button" id="copy">Copiar invitación / Copy invite</button>
-    <p id="status" role="status" aria-live="polite"></p>
-    <p class="sub"><small>Canal público: cualquiera con el nombre y la clave puede participar. La comunicación depende de la cobertura y las rutas MeshCore disponibles en cada zona.</small></p>
-    <p>73! — Roure 📡</p>
-  </article>
-  <script>
-    document.getElementById('copy').addEventListener('click', async () => {
-      const link = 'meshcore://channel/add?name=%23latinosfl&secret=10ac30de4f5a420c6dc131383715d03c';
-      try {
-        await navigator.clipboard.writeText(link);
-        document.getElementById('status').textContent = 'Invitación copiada / Invitation copied';
-      } catch (error) {
-        document.getElementById('status').textContent = 'Copia manual: ' + link;
-      }
-    });
-  </script>
-</body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Únete al canal público #latinosfl de MeshCore en toda Florida.">
+<meta name="theme-color" content="#031321">
+<title>#latinosfl — MeshCore Florida</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#031321;color:#f2f7ff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+main{max-width:660px;margin:0 auto;background:linear-gradient(180deg,#04162b,#071f36 66%,#031523);min-height:100vh;border-left:1px solid #185a7b;border-right:1px solid #185a7b;box-shadow:0 0 80px #008ae333}
+.art{position:relative;min-height:380px;padding:20px 18px 32px;text-align:center;overflow:hidden;border-bottom:1px solid #08688f}
+.art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,12,31,.25),rgba(1,14,33,.40) 36%,rgba(1,14,32,.94) 94%),url(data:image/webp;base64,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) center/cover;opacity:.92}
+.art>*{position:relative;z-index:1}
+.brand{font-weight:800;letter-spacing:.02em;font-size:1.55rem;text-shadow:0 0 18px #20bfff;display:inline-flex;align-items:center;gap:.45em;margin:14px 0 22px}.brand i{font-style:normal;color:#0fbaff}
+h1{font-size:clamp(3.1rem,11vw,5rem);font-style:italic;color:white;margin:0;text-shadow:0 0 28px #00baff,0 2px 2px #001}
+h1 b{color:#f43d51}h1 span{color:#fff}
+.eyebrow{font-weight:750;color:#73eaff;letter-spacing:.12em;font-size:.78rem;margin:14px auto 0}
+.lead{font-size:1.03rem;max-width:470px;margin:20px auto;color:#e3f5ff;text-shadow:0 2px 10px #001}
+.map{width:110px;height:88px;margin:10px auto 0;display:block;filter:drop-shadow(0 0 7px #18c7ff)}
+main .content{padding:20px 22px 36px;text-align:center}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 25px}.feature{border:1px solid #1473a0;background:#09263c;border-radius:12px;padding:14px 6px;font-size:.78rem;color:#d8edfc}.feature strong{display:block;color:#61e9ff;font-size:1.4rem;margin-bottom:4px}
+a.join{display:block;padding:17px 14px;text-decoration:none;color:#021627;background:linear-gradient(120deg,#2fe4ff,#53ccff);border:2px solid #89eaff;border-radius:16px;font-weight:800;font-size:1.1rem;box-shadow:0 0 17px #19d2ff77;margin:18px 0 9px}
+a.join:focus-visible,button:focus-visible{outline:3px solid #ffa347;outline-offset:4px}
+.muted{font-size:.82rem;color:#b6d0e0}.details{background:#081f33;border:1px solid #197cb0;border-radius:15px;padding:14px 12px;margin-top:22px;text-align:left}
+.details h2{margin:0 0 10px;font-size:1.02rem;color:#71eaff}
+.key{display:block;font:600 .84rem/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;color:#d5f6ff;overflow-wrap:anywhere}
+button{cursor:pointer;background:#123f60;border:1px solid #338ec1;border-radius:10px;color:#d9faff;padding:11px 14px;font-weight:700;margin:12px 0}
+footer{color:#9bbdcd;font-size:.82rem;padding:0 16px 30px;text-align:center}
+@media(max-width:420px){.art{min-height:345px}.features{gap:6px}.feature{font-size:.72rem}}
+</style></head>
+<body><main>
+<section class="art" aria-label="MeshCore Florida Latino community">
+<div class="brand"><i>◉──◉──◉</i> MeshCore</div>
+<div class="eyebrow">📡 RED MESH · FLORIDA</div>
+<h1>#latinos<b>fl</b></h1>
+<svg class="map" viewBox="0 0 110 90" aria-label="Florida mesh network outline" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 11 L58 11 L62 25 L78 26 L85 37 L93 42 L90 53 L97 62 L91 70 L89 79 L81 85 L74 83 L67 74 L64 61 L57 54 L45 41 L34 34 L23 31 L10 23 Z" stroke="#43dcff" stroke-width="2.8"/><g stroke="#49c5ef" stroke-width=".8" opacity=".7"><path d="M8 11 L45 41 L78 26 L91 70 L64 61 L58 11 L89 79 L45 41 L10 23 L64 61"/></g><g fill="#48e6ff"><circle cx="8" cy="11" r="3"/><circle cx="45" cy="41" r="3"/><circle cx="78" cy="26" r="3"/><circle cx="91" cy="70" r="3"/><circle cx="64" cy="61" r="3"/><circle cx="58" cy="11" r="3"/></g></svg>
+<p class="lead">Canal público MeshCore para la comunidad latina y operadores LoRa de habla hispana en <strong>todo el estado de Florida</strong>.</p>
+</section>
+<div class="content">
+<div class="features"><div class="feature"><strong>▂▅▇</strong>Pruebas de señal</div><div class="feature"><strong>◎</strong>Repetidores y consejos</div><div class="feature"><strong>♧</strong>Conecta con operadores</div></div>
+<a class="join" href="meshcore://channel/add?name=%23latinosfl&amp;secret=10ac30de4f5a420c6dc131383715d03c">📲 ÚNETE AL CANAL · JOIN CHANNEL</a>
+<p class="muted">Toca el botón desde un teléfono con MeshCore instalado. Si no abre, agrega el canal manualmente.</p>
+<div class="details"><h2>Datos del canal / Channel details</h2><div><strong>Nombre:</strong> <code>#latinosfl</code></div><div><strong>Secret Key:</strong><span class="key">10ac30de4f5a420c6dc131383715d03c</span></div></div>
+<button id="copy" type="button">Copiar invitación · Copy invite</button><p class="muted" id="status" role="status" aria-live="polite"></p>
+</div><footer>Canal público. La comunicación depende de la cobertura MeshCore disponible en cada zona.<p>73! — Roure 📡</p></footer>
+</main><script>document.getElementById("copy").addEventListener("click",async()=>{const v="meshcore://channel/add?name=%23latinosfl&secret=10ac30de4f5a420c6dc131383715d03c";try{await navigator.clipboard.writeText(v);document.getElementById("status").textContent="Invitación copiada / Invitation copied";}catch(e){document.getElementById("status").textContent="Copia manual: "+v;}})</script></body></html>
