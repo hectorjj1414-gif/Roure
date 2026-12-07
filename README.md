@@ -1,24 +1,26 @@
-# 📡 #latinosfl — MeshCore Central Florida
+# 📡 #latinosfl — MeshCore Florida
 
-**Canal público MeshCore para la comunidad latina de Central Florida.**
+**¡Un canal público MeshCore para la comunidad latina en todo Florida!**
 
-¡Saludos! Soy **Roure**, desde Casselberry, Florida. Creamos `#latinosfl` para que operadores LoRa y MeshCore de habla hispana de **Orlando, Casselberry, Sanford, Winter Park, Altamonte Springs, Kissimmee y alrededores** puedan conectar, compartir pruebas de señal y conocer más sobre repetidores.
+¡Saludos! Somos **#latinosfl**, un espacio abierto a operadores de MeshCore y LoRa de habla hispana de **cualquier región de Florida**. Desde el sur hasta el norte del estado, queremos conectar a más personas, compartir pruebas de señal, aprender sobre repetidores y fortalecer la comunidad de comunicación fuera de la red celular.
+
+No importa en qué ciudad de Florida estés: si usas MeshCore, ¡eres bienvenido! La comunicación por radio depende de los nodos, repetidores y rutas disponibles en cada zona.
 
 ## 👉 Únete al canal / Join the channel
 
 **[Abrir invitación #latinosfl — Join MeshCore channel](https://hectorjj1414-gif.github.io/Roure/)**
 
-Entra desde tu teléfono y pulsa **Abrir en MeshCore / Join Channel**. Es posible que necesites abrir la página en Chrome con la aplicación MeshCore instalada.
+Abre el enlace desde tu teléfono y pulsa **Abrir en MeshCore / Join Channel**. Si el navegador no abre MeshCore, usa los datos del canal para agregarlo manualmente.
 
-### Datos para unirse manualmente / Manual channel details
+### Datos del canal / Channel details
 
-- **Canal / Channel:** `#latinosfl`
+- **Nombre / Name:** `#latinosfl`
 - **Clave / Channel key:** `10ac30de4f5a420c6dc131383715d03c`
 
-Este es un **canal público**, no un medio para mensajes privados. Cualquiera que conozca el nombre y la clave puede participar.
+**Este canal es público.** Cualquier persona con el nombre y la clave puede enviar y recibir mensajes cuando tenga acceso a una ruta de radio compatible. No lo uses para comunicaciones privadas.
 
 ---
 
-**English:** Join `#latinosfl`, a public Spanish-speaking MeshCore LoRa channel serving Orlando and Central Florida. Tap the [channel invitation](https://hectorjj1414-gif.github.io/Roure/) on a phone with MeshCore installed.
+**English:** Join **#latinosfl**, a public Spanish-speaking MeshCore channel open to radio operators throughout **Florida**. Connect with the community, compare signal tests, and discuss local repeaters. Use the [channel invitation](https://hectorjj1414-gif.github.io/Roure/) on a phone with MeshCore installed. Actual radio reach depends on local mesh coverage.
 
 **73! — Roure 📡**
