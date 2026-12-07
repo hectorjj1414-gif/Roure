@@ -1,10 +1,10 @@
 # 📡 #latinosfl — MeshCore Florida
 
-**¡Un canal público MeshCore para la comunidad latina en todo Florida!**
+**¡Un canal público MeshCore para la comunidad latina en toda Florida!**
 
 ¡Saludos! Somos **#latinosfl**, un espacio abierto a operadores de MeshCore y LoRa de habla hispana de **cualquier región de Florida**. Desde el sur hasta el norte del estado, queremos conectar a más personas, compartir pruebas de señal, aprender sobre repetidores y fortalecer la comunidad de comunicación fuera de la red celular.
 
-No importa en qué ciudad de Florida estés: si usas MeshCore, ¡eres bienvenido! La comunicación por radio depende de los nodos, repetidores y rutas disponibles en cada zona.
+Desde cualquier parte de Florida, si usas MeshCore, ¡eres bienvenido! La comunicación por radio depende de los nodos, repetidores y rutas disponibles en cada zona.
 
 ## 👉 Únete al canal / Join the channel
 
